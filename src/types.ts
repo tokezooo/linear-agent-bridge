@@ -11,6 +11,7 @@ export interface OpenClawPluginApi {
   };
   callGateway?: unknown;
   registerHttpRoute: (opts: {
+    auth: "gateway" | "plugin";
     path: string;
     handler: (
       req: IncomingMessage,

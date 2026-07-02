@@ -2,6 +2,9 @@
   "id": "linear-agent-bridge",
   "name": "Linear",
   "description": "Linear agent webhook bridge for OpenClaw dev runs",
+  "activation": {
+    "onStartup": true
+  },
   "configSchema": {
     "type": "object",
     "additionalProperties": false,
